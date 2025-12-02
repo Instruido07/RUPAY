@@ -1844,7 +1844,6 @@ TextoMassa("OBS: Caso, você deseje sair do programa ou retornar ao menu, digite
 }
 
 
-
 /*Falta:
 1 - Arrumar o TextoMassa (10)
 2- Implementar tabela hash para melhorar a busca de usuários
